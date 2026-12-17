@@ -15,7 +15,7 @@
 
 ## Dashboard
 
-Open [`dashboard.html`](dashboard.html) (works locally and on GitHub Pages) — four sections mirroring the analysis: Overview, Station areas, Time patterns, Method & data quality. `outputs/dashboard_data_echo_delta.csv` is the clean Echo/Delta extract for rebuilding the same views in Looker Studio (Data Studio); see `docs/dashboard_guide.md`.
+Open [`dashboard.html`](dashboard.html) (works locally and on GitHub Pages) — four sections mirroring the analysis: Overview, Station areas, Time patterns, Method & data quality. `outputs/dashboard_data_echo_delta_part1.csv … part3.csv (split for GitHub upload limits; concatenate or regenerate with analysis/run_analysis.py)` is the clean Echo/Delta extract for rebuilding the same views in Looker Studio (Data Studio); see `docs/dashboard_guide.md`.
 
 ## Method (the part that makes the numbers trustworthy)
 
