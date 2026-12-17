@@ -5,7 +5,7 @@ How quickly does Dublin Fire Brigade reach life-threatening ambulance calls,
 and where and when does it miss the national target? 83,233 incidents,
 1 Jan–31 Dec 2025 (Smart Dublin / Dublin City Council, CC-BY).
 
-## Headline
+## Main findings
 - **Echo** (cardiac/respiratory arrest): median 11.1 min, 78.4% within 18:59
   patient-experienced (80.0% official-clock approximation vs the 2025 HSE
   target of 75%).
