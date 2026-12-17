@@ -5,7 +5,7 @@ Dublin Fire Brigade ambulance response-time analysis (2025).
 Input : data/raw/dfb-ambulance-incidents-2025.csv
         (Smart Dublin / Dublin City Council, CC-BY)
 Output: outputs/*.csv summary tables, outputs/clean_incidents.csv,
-        images/*.png charts, outputs/headline_metrics.json
+        images/*.svg charts (plus .png locally), outputs/headline_metrics.json
 
 Method in one paragraph
 -----------------------

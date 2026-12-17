@@ -2,8 +2,8 @@
 
 **Dublin ambulance response-time analysis** | github.com/Rpmali/dublin-ambulance-response | Dec 2026
 
-- Analysed 83,233 Dublin Fire Brigade ambulance incidents (2025 open data) in BigQuery SQL and Python, reconstructing incident timelines from time-of-day timestamps and measuring Echo/Delta response against the 2025 HSE targets (75%/45% within 18:59).
-- Found Delta patients wait a median 24.2 minutes (38.4% within 18:59) driven by a 9.9-minute median dispatch queue that exceeds 20 minutes on evenings, with Skerries/Balbriggan below 16% within target; validated the method against HSE-published figures (Echo 80.0% / Delta 45.6% official-clock approximation vs 80%/50% Dublin & North East).
+- Analysed 83,233 Dublin Fire Brigade ambulance incidents (2025 open data) in Python (pandas), with matching BigQuery SQL, reconstructing incident timelines from time-of-day timestamps and measuring Echo/Delta response against the 2025 HSE targets (75%/45% within 18:59).
+- Found Delta patients wait a median 24.2 minutes (38.4% within 18:59) driven by a 9.9-minute median dispatch queue that exceeds 20 minutes on evenings, with Skerries/Balbriggan below 16% within target; validated the method against HSE-published figures using PHECC clock-start allowances (Echo 80.0% / Delta 45.6% approximation vs 80%/50% Dublin & North East).
 - Built a four-section dashboard, summary tables and a findings report with three operational recommendations; documented missing-arrival-time bias (12.6%) with sensitivity denominators instead of hiding it.
 
 Skills line: change "Looker Studio" to "Looker Studio (Data Studio)" if you

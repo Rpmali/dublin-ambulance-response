@@ -1,6 +1,6 @@
 # Dashboard guide
 
-`dashboard.html` in the repo root is the published dashboard (GitHub Pages).
+`index.html` in the repo root is the published dashboard (GitHub Pages).
 To rebuild the same four pages in Looker Studio (Data Studio):
 1. Upload `outputs/dashboard_data_echo_delta_part*.csv` to Google Sheets / BigQuery
    and connect it as the data source.

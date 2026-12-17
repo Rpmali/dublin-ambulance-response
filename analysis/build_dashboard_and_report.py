@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build dashboard.html and docs/findings.pdf from outputs/ + images/."""
+"""Build index.html (dashboard) and docs/findings.pdf from outputs/ + images/."""
 from pathlib import Path
 import textwrap
 
@@ -55,11 +55,11 @@ footer{{color:#5a6b7d;font-size:13px;padding:0 5vw 30px;max-width:1100px;margin:
 <img src="images/07_validation_vs_hse.svg" alt="Validation against HSE figures">
 <img src="images/06_data_quality.svg" alt="Missing IA by station area">
 <p>12.6% of incidents have no arrival (IA) time, so the headline KPI uses valid response times, with an all-incidents sensitivity of Echo 69.3% / Delta 33.4%.
-The official clock starts at call verification (not in open data); approximating it (60s Echo / 180s Delta) gives 80.0% / 45.6%, close to HSE-published
+The official clock starts after call verification/triage (PHECC STN001 allowances: 60s Echo / 180s Delta; actual verification time is not in open data); approximating it gives 80.0% / 45.6%, close to HSE-published
 Dublin &amp; North East 80% / 50% and national 72% / 45%. Full method in <a href="docs/method.md">docs/method.md</a>.</p></section>
 </main><footer>Data: Dublin City Council / Smart Dublin (CC-BY). Targets: HSE National Service Plan 2025 (Echo 75%, Delta 45% within 18:59, national aggregate).
 Updated when new data is published. Analysis by Rupesh Mali.</footer></body></html>"""
-(ROOT / "dashboard.html").write_text(html)
+(ROOT / "index.html").write_text(html)
 
 # ---- findings.pdf (2 pages) ----
 def text_page(pdf, title, blocks):
@@ -94,7 +94,7 @@ with PdfPages(ROOT / "docs/findings.pdf") as pdf:
             "Response = IA (in attendance) − TOC (call received). Timestamps are time-of-day only, so timelines are reconstructed anchored on ORD, rolling past midnight; TOC is taken as the previous evening only when the implied queue is ≤4 hours, otherwise invalid (0.8% excluded). Primary KPI denominator is valid response times (Echo 1,807/2,044; Delta 34,789/40,052).",
             "12.6% of incidents have no IA time. Counting all missing/invalid as misses gives Echo 69.3% / Delta 33.4% — reported as a sensitivity, because missing IA mixes stood-down calls with unrecorded arrivals (a third still have leaving-scene times)."]),
         ("Targets and validation", [
-            "The quoted '80% within 18:59' is the HIQA-era standard. 2025 HSE National Service Plan targets are Echo 75% and Delta 45% within 18:59 (national aggregates). The official clock starts at call verification, absent from open data; approximating with PHECC allowances (60s/180s) gives DFB Echo 80.0% / Delta 45.6%, against HSE-published 2025 Dublin & North East 80%/50% and national 72%/45%. DFB is a Dublin City Council service and the region is wider than DFB, so this is a plausibility check — and it passes."]),
+            "The quoted '80% within 18:59' is the HIQA-era standard. 2025 HSE National Service Plan targets are Echo 75% and Delta 45% within 18:59 (national aggregates). PHECC STN001 sets clock-start allowances of 60s (cardiac/respiratory arrest) and 180s (other); actual verification time is absent from open data, so approximating with those allowances gives DFB Echo 80.0% / Delta 45.6%, against HSE-published 2025 Dublin & North East 80%/50% and national 72%/45%. DFB is run by Dublin City Council, part-funded by the HSE with no SLA, and the region is wider than DFB, so this is a plausibility check, not an exact reconciliation. Sources linked in README."]),
         ("Recommendations", [
             "1. Attack the evening Delta queue (17:00–23:00 cover/dispatch capacity), not turnout.",
             "2. Treat Skerries/Balbriggan/Swords as travel-time geography: dynamic deployment / first-responder cover, reported separately.",
@@ -102,4 +102,4 @@ with PdfPages(ROOT / "docs/findings.pdf") as pdf:
         ("Sources", [
             "Smart Dublin / Dublin City Council DFB incident data (CC-BY); data.gov.ie field definitions; HSE parliamentary-question responses 2025–26 (targets and published performance); HIQA pre-hospital KPI report (2012); PHECC dispatch standard. Code, SQL, tables and dashboard are in the GitHub repo. Updated when new data is published."]),
     ])
-print("dashboard.html and docs/findings.pdf written")
+print("index.html and docs/findings.pdf written")

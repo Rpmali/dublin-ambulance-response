@@ -46,15 +46,25 @@ Timestamps are time-of-day only. Anchoring on ORD:
   still quoted in a 2014 Oireachtas answer). The 2025 HSE National Service
   Plan targets are Purple/Echo 75% and Red/Delta 45% within 18:59,
   national aggregates, not local targets.
-- The official clock starts when call verification completes (HIQA), with
-  PHECC clock-start allowances of 60s (cardiac/respiratory arrest) and
-  180s (other). Verification time is not in the open data, so
-  IA − (TOC + allowance) is an approximation used only for validation.
+- The official clock does not start when the call is received. PHECC
+  STN001 EMS Priority Dispatch Standard v5 (2020), Table 1, sets the
+  response clock start at 60 seconds for cardiac/respiratory arrest and
+  180 seconds for all other incidents, allowing for call
+  verification/triage: https://www.phecit.ie/Custom/BSIDocumentSelector/Pages/DocumentViewer.aspx?id=oGsVrspmiT0dOhDFFXZvIz0q5GYO7igwzB6buxHEgeAv3r3L0PQskx1Ab43WhchLRSYLXxHFWCQ%252bU%252bfXr3M4pYkdSOVm%252fwnYZE57yAMym6f%252f7VSgXZUbiAUtZRweGc9SSLXIpskgskhwOEQNjl20sDNE%252btLRx9%252fdfBg41p3E4zM%253d
+  Actual verification time per incident is not in the open data, so
+  IA − (TOC + standard allowance) is an approximation used only for
+  validation, not a replica of the official KPI.
 - Validation: approximation gives DFB Echo 80.0%, Delta 45.6%.
-  HSE-published 2025: national 72%/45%, Dublin & North East 80%/50%.
-  DFB is run by Dublin City Council (no HSE SLA/governance), and the
+  HSE-published 2025: national 72%/45% (http://about.hse.ie/api/v2/download-file/file_based_publications/PQ_75141-25_-_Ken_OFlynn.pdf),
+  Dublin & North East 80%/50% (https://about.hse.ie/api/v2/download-file/file_based_publications/PQ_68558-25_-_Cathy_Bennett.pdf).
+  DFB is run by Dublin City Council and part-funded by the HSE
+  (€9.18m/year; https://www.dublincity.ie/sites/default/files/2026-10/final-dublin-city-council-audit-report-2025.pdf), with no SLA or MoU in place (https://about.hse.ie/api/v2/download-file/file_based_publications/PQ_12779-26_-_Barry_Heneghan.pdf), and the
   regional figure includes National Ambulance Service area beyond DFB,
   so exact agreement is not expected; closeness supports the method.
+- Tooling honesty: every number here was produced by
+  analysis/run_analysis.py (Python/pandas). sql/ contains matching
+  BigQuery SQL implementing the same rules; it was not run in BigQuery
+  to produce these results.
 
 ## Limitations
 - Final recorded criticality only; a call upgraded/downgraded mid-incident

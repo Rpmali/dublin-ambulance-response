@@ -31,7 +31,8 @@ December was worst (Delta 32.6%); March best (42.6%).
 See [method.md](method.md). In brief: response = IA − TOC with midnight
 timeline reconstruction; primary denominator is valid response times with
 an all-incidents sensitivity (Echo 69.3% / Delta 33.4%) for the 12.6%
-missing IA times; official-clock approximation validates against
+missing IA times; official-clock approximation (PHECC STN001 clock-start
+allowances, 60s/180s — see method.md for sources) is consistent with
 HSE-published 2025 figures (Dublin & North East 80%/50%, national 72%/45%).
 Recommendations: fix the evening Delta queue, treat the north-county
 station areas as travel-time geography, and fix IA capture.
