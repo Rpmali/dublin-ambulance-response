@@ -1,0 +1,15 @@
+station_area,incidents,missing_ia_pct,invalid_toc_pct,valid_response_pct
+Tara Street,10963,16.0,0.7,83.0
+Swords,3627,15.0,0.6,84.2
+Dun Laoghaire,339,14.2,0.3,84.7
+Skerries,1121,13.1,1.1,85.6
+Blanchardstown,4983,13.0,0.8,85.7
+Tallaght,14040,12.9,1.1,85.8
+North Strand,4272,12.8,0.4,86.3
+Phibsborough,8710,12.5,0.8,86.2
+Dolphins Barn,8763,12.4,1.2,86.0
+Donnybrook,3319,12.1,0.3,87.2
+Finglas,7614,11.6,1.1,86.9
+Rathfarnharm,5060,10.7,0.5,88.5
+Kilbarrack,9171,9.6,0.5,89.5
+Balbriggan,1251,9.5,1.7,88.7

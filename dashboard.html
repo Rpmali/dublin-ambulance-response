@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dublin ambulance response times 2025 — dashboard</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;margin:0;background:#f4f6f9;color:#16283c}
+header{background:#14365e;color:#fff;padding:28px 5vw}header p{opacity:.85;max-width:900px}
+main{padding:20px 5vw 40px;max-width:1100px;margin:auto}section{background:#fff;border-radius:12px;padding:20px;margin:18px 0;box-shadow:0 1px 4px #0001}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.card{background:#eef3f8;border-radius:10px;padding:16px}.card b{font-size:28px;display:block;color:#14365e}
+img{width:100%;height:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid #e6e9ee;text-align:right}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+footer{color:#5a6b7d;font-size:13px;padding:0 5vw 30px;max-width:1100px;margin:auto}a{color:#0e7c7b}</style></head><body>
+<header><h1>Dublin ambulance response times, 2025</h1>
+<p>How quickly does Dublin Fire Brigade reach life-threatening calls, and where and when does it miss the national target?
+83,233 incidents · Echo = cardiac/respiratory arrest · Delta = other life-threatening · Response = in attendance − call received.</p></header>
+<main>
+<section><h2>1 · Overview — is the target met?</h2><div class="cards">
+<div class="card"><b>83,233</b>incidents in 2025</div>
+<div class="card"><b>78.4%</b>Echo within 18:59 (patient-experienced; 80.0% official-clock approx. vs 75% target)</div>
+<div class="card"><b>38.4%</b>Delta within 18:59 (45.6% official-clock approx. vs 45% target)</div>
+<div class="card"><b>24.2 min</b>Delta median response (Echo 11.1 min)</div></div>
+<img src="images/01_monthly_kpi.svg" alt="Monthly Echo and Delta KPI">
+<img src="images/05_segment_decomposition.svg" alt="Queue, turnout and travel decomposition">
+<p>The Delta delay is mostly the queue before a vehicle is ordered (median 9.9 min, 90th percentile 74.7 min), not turnout (~1.2 min).</p></section>
+<section><h2>2 · Station areas — where does it miss?</h2>
+<img src="images/02_station_area_kpi.svg" alt="KPI by station area">
+<table><tr><th>Station area (incident)</th><th>Criticality</th><th>Incidents</th><th>Valid</th><th>Median min</th><th>P90 min</th><th>Within 18:59</th><th>Missing IA</th></tr>
+<tr><td>Skerries</td><td>Delta</td><td>517</td><td>458</td><td>40.1</td><td>106.0</td><td>11.6%</td><td>11.4%</td></tr>
+<tr><td>Balbriggan</td><td>Delta</td><td>561</td><td>502</td><td>41.3</td><td>118.1</td><td>15.5%</td><td>9.6%</td></tr>
+<tr><td>Swords</td><td>Delta</td><td>1,758</td><td>1,504</td><td>29.3</td><td>94.8</td><td>27.3%</td><td>13.9%</td></tr>
+<tr><td>Tallaght</td><td>Delta</td><td>7,038</td><td>6,088</td><td>29.4</td><td>105.6</td><td>30.2%</td><td>13.0%</td></tr>
+<tr><td>Blanchardstown</td><td>Delta</td><td>2,289</td><td>1,967</td><td>25.3</td><td>88.1</td><td>34.7%</td><td>13.5%</td></tr>
+<tr><td>Finglas</td><td>Delta</td><td>3,493</td><td>3,058</td><td>23.9</td><td>89.9</td><td>36.4%</td><td>11.6%</td></tr>
+<tr><td>Rathfarnharm</td><td>Delta</td><td>2,216</td><td>1,964</td><td>24.5</td><td>93.1</td><td>36.4%</td><td>11.0%</td></tr>
+<tr><td>Kilbarrack</td><td>Delta</td><td>4,491</td><td>4,049</td><td>24.2</td><td>83.9</td><td>36.9%</td><td>9.5%</td></tr>
+<tr><td>Dolphins Barn</td><td>Delta</td><td>4,196</td><td>3,644</td><td>24.2</td><td>94.3</td><td>39.7%</td><td>12.5%</td></tr>
+<tr><td>Donnybrook</td><td>Delta</td><td>1,454</td><td>1,267</td><td>21.3</td><td>74.1</td><td>44.3%</td><td>12.2%</td></tr>
+<tr><td>Phibsborough</td><td>Delta</td><td>4,181</td><td>3,627</td><td>20.6</td><td>84.4</td><td>46.1%</td><td>12.4%</td></tr>
+<tr><td>North Strand</td><td>Delta</td><td>2,046</td><td>1,771</td><td>19.6</td><td>74.0</td><td>48.1%</td><td>12.9%</td></tr>
+<tr><td>Tara Street</td><td>Delta</td><td>5,664</td><td>4,762</td><td>19.1</td><td>78.5</td><td>49.8%</td><td>15.3%</td></tr>
+<tr><td>Dun Laoghaire</td><td>Delta</td><td>148</td><td>128</td><td>14.8</td><td>35.9</td><td>68.8%</td><td>11.5%</td></tr>
+<tr><td>Skerries</td><td>Echo</td><td>33</td><td>27</td><td>18.5</td><td>43.1</td><td>55.6%</td><td>18.2%</td></tr>
+<tr><td>Balbriggan</td><td>Echo</td><td>30</td><td>27</td><td>16.9</td><td>32.3</td><td>66.7%</td><td>10.0%</td></tr>
+<tr><td>Swords</td><td>Echo</td><td>91</td><td>74</td><td>13.9</td><td>35.9</td><td>68.9%</td><td>18.7%</td></tr>
+<tr><td>Kilbarrack</td><td>Echo</td><td>230</td><td>208</td><td>11.0</td><td>36.0</td><td>72.6%</td><td>8.7%</td></tr>
+<tr><td>Tallaght</td><td>Echo</td><td>370</td><td>333</td><td>12.8</td><td>33.1</td><td>77.8%</td><td>10.0%</td></tr>
+<tr><td>Blanchardstown</td><td>Echo</td><td>112</td><td>100</td><td>11.2</td><td>31.8</td><td>78.0%</td><td>10.7%</td></tr>
+<tr><td>Rathfarnharm</td><td>Echo</td><td>110</td><td>97</td><td>10.8</td><td>29.9</td><td>78.4%</td><td>11.8%</td></tr>
+<tr><td>North Strand</td><td>Echo</td><td>90</td><td>79</td><td>10.6</td><td>29.8</td><td>78.5%</td><td>11.1%</td></tr>
+<tr><td>Finglas</td><td>Echo</td><td>168</td><td>153</td><td>10.4</td><td>37.4</td><td>79.7%</td><td>8.3%</td></tr>
+<tr><td>Dolphins Barn</td><td>Echo</td><td>204</td><td>184</td><td>10.6</td><td>31.6</td><td>79.9%</td><td>9.8%</td></tr>
+<tr><td>Donnybrook</td><td>Echo</td><td>75</td><td>66</td><td>11.1</td><td>30.4</td><td>80.3%</td><td>10.7%</td></tr>
+<tr><td>Tara Street</td><td>Echo</td><td>282</td><td>239</td><td>9.8</td><td>27.0</td><td>82.4%</td><td>14.9%</td></tr>
+<tr><td>Phibsborough</td><td>Echo</td><td>207</td><td>185</td><td>9.6</td><td>28.6</td><td>83.8%</td><td>10.6%</td></tr>
+<tr><td>Dun Laoghaire</td><td>Echo</td><td>42</td><td>35</td><td>10.4</td><td>16.0</td><td>91.4%</td><td>16.7%</td></tr>
+</table>
+<p>Station area is where the incident occurred, not necessarily the responding crew's station. Small-n caution: Dun Laoghaire, Skerries/Balbriggan Echo.</p></section>
+<section><h2>3 · Time patterns — when does it miss?</h2>
+<img src="images/04_hourly_volume_kpi.svg" alt="Hourly volume and KPI">
+<img src="images/03_delta_heatmap.svg" alt="Delta median response heatmap">
+<p>Delta troughs at 18:00–20:00 (25.6–28.5% within 18:59, median queue 20.6–25.7 min) versus 70.2% at 04:00. December was the worst month (32.6%).</p></section>
+<section><h2>4 · Method &amp; data quality — can you trust it?</h2>
+<img src="images/07_validation_vs_hse.svg" alt="Validation against HSE figures">
+<img src="images/06_data_quality.svg" alt="Missing IA by station area">
+<p>12.6% of incidents have no arrival (IA) time, so the headline KPI uses valid response times, with an all-incidents sensitivity of Echo 69.3% / Delta 33.4%.
+The official clock starts at call verification (not in open data); approximating it (60s Echo / 180s Delta) gives 80.0% / 45.6%, close to HSE-published
+Dublin &amp; North East 80% / 50% and national 72% / 45%. Full method in <a href="docs/method.md">docs/method.md</a>.</p></section>
+</main><footer>Data: Dublin City Council / Smart Dublin (CC-BY). Targets: HSE National Service Plan 2025 (Echo 75%, Delta 45% within 18:59, national aggregate).
+Updated when new data is published. Analysis by Rupesh Mali.</footer></body></html>

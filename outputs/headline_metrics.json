@@ -1,0 +1,104 @@
+{
+  "total_incidents": 83233,
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-31",
+  "station_areas": 14,
+  "by_criticality": {
+    "Delta": 40052,
+    "Alpha": 13913,
+    "Charlie": 13211,
+    "Bravo": 12061,
+    "Echo": 2044,
+    "Omega": 1952
+  },
+  "echo": {
+    "incidents": 2044,
+    "valid_response": 1807,
+    "missing_ia_pct": 11.3,
+    "invalid_toc_pct": 0.0,
+    "median_response_min": 11.1,
+    "p90_response_min": 32.5,
+    "pct_within_1859_valid": 78.4,
+    "pct_within_1859_all_incidents": 69.3,
+    "pct_within_official_approx_valid": 80.0,
+    "median_queue_min": 3.0,
+    "p90_queue_min": 16.4,
+    "median_turnout_min": 1.6,
+    "median_travel_min": 5.8
+  },
+  "delta": {
+    "incidents": 40052,
+    "valid_response": 34789,
+    "missing_ia_pct": 12.5,
+    "invalid_toc_pct": 0.2,
+    "median_response_min": 24.2,
+    "p90_response_min": 90.1,
+    "pct_within_1859_valid": 38.4,
+    "pct_within_1859_all_incidents": 33.4,
+    "pct_within_official_approx_valid": 45.6,
+    "median_queue_min": 9.9,
+    "p90_queue_min": 74.7,
+    "median_turnout_min": 1.2,
+    "median_travel_min": 8.8
+  },
+  "all": {
+    "incidents": 83233,
+    "valid_response": 71748,
+    "missing_ia_pct": 12.6,
+    "invalid_toc_pct": 0.8,
+    "median_response_min": 27.0,
+    "p90_response_min": 118.2,
+    "pct_within_1859_valid": 34.8,
+    "pct_within_1859_all_incidents": 30.0,
+    "pct_within_official_approx_valid": 41.5,
+    "median_queue_min": 11.9,
+    "p90_queue_min": 103.1,
+    "median_turnout_min": 1.2,
+    "median_travel_min": 9.0
+  },
+  "targets_2025_nsp": {
+    "echo_pct": 75,
+    "delta_pct": 45,
+    "threshold": "18:59"
+  },
+  "hse_published_2025": {
+    "national_echo_pct": 72,
+    "national_delta_pct": 45,
+    "dublin_north_east_echo_pct": 80,
+    "dublin_north_east_delta_pct": 50
+  },
+  "segments_within_vs_missed": {
+    "Echo": {
+      "within": {
+        "n": 1416,
+        "median_queue_min": 2.6,
+        "median_turnout_min": 1.6,
+        "median_travel_min": 5.2,
+        "median_response_min": 10.0
+      },
+      "missed": {
+        "n": 391,
+        "median_queue_min": 14.9,
+        "median_turnout_min": 1.4,
+        "median_travel_min": 12.6,
+        "median_response_min": 30.9
+      }
+    },
+    "Delta": {
+      "within": {
+        "n": 13372,
+        "median_queue_min": 4.5,
+        "median_turnout_min": 1.5,
+        "median_travel_min": 5.8,
+        "median_response_min": 12.8
+      },
+      "missed": {
+        "n": 21417,
+        "median_queue_min": 24.8,
+        "median_turnout_min": 1.1,
+        "median_travel_min": 12.0,
+        "median_response_min": 40.1
+      }
+    }
+  }
+}
